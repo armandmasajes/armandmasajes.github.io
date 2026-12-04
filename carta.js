@@ -22,7 +22,7 @@
     '<div class="carta-caja">' +
     '<p class="carta-sobre">✦ Una invitación para ti ✦</p>' +
     '<div class="carta-papel" aria-hidden="true">' +
-    '<span>Estás invitado a</span><b>un momento de calma</b><em>a domicilio o en casa de Edgar</em></div>' +
+    '<span>Estás invitado a</span><b>un momento de calma</b><em>a domicilio o en nuestro espacio de masajes</em></div>' +
     '<button type="button" class="carta-sello" aria-label="Abrir la invitación"><span>A</span></button>' +
     '<p class="carta-pista">Toca el sello para abrirla</p>' +
     '<button type="button" class="carta-saltar">Entrar sin abrir</button>' +

@@ -165,7 +165,7 @@
     x.fillText('ARMAND', 540 + 5, H - 150);
     esp(x, 0);
     x.fillStyle = '#a9b1a9'; x.font = '500 25px Montserrat, sans-serif';
-    x.fillText('Masajes a domicilio o en casa de Edgar', 540, H - 108);
+    x.fillText('Masajes a domicilio o en nuestro espacio de masajes', 540, H - 108);
     x.fillText('Se canjea por WhatsApp, con cita previa', 540, H - 74);
 
     actualizaWa(para, de, msg, s);
